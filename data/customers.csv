@@ -1,0 +1,1001 @@
+customer_id,name,age,gender,city,income,spending_score,tenure,monthly_visits,favorite_product,favorite_category,purchase_frequency,churn
+1,Customer_1,38,Male,Dallas,141958,52,8,29,Watch,Fashion,7,0
+2,Customer_2,28,Female,Chicago,26265,83,7,11,Phone,Sports,4,0
+3,Customer_3,19,Male,New York,80263,24,3,22,Watch,Sports,12,0
+4,Customer_4,38,Male,Los Angeles,84925,38,2,28,Headphones,Electronics,1,0
+5,Customer_5,61,Female,Houston,73707,58,6,29,Laptop,Electronics,17,0
+6,Customer_6,20,Female,New York,126970,59,3,12,Shoes,Fashion,5,0
+7,Customer_7,56,Female,Los Angeles,23890,7,5,9,Watch,Fashion,18,0
+8,Customer_8,26,Female,Dallas,30627,89,2,26,Headphones,Electronics,2,0
+9,Customer_9,25,Female,Chicago,144243,92,7,12,Shoes,Sports,15,0
+10,Customer_10,57,Male,New York,126530,78,1,4,Shoes,Electronics,4,0
+11,Customer_11,21,Female,Dallas,39457,6,6,10,Watch,Fashion,18,0
+12,Customer_12,53,Female,Dallas,92409,44,2,10,Phone,Electronics,14,0
+13,Customer_13,40,Male,Chicago,52606,48,8,14,Shoes,Electronics,8,0
+14,Customer_14,41,Female,Houston,109812,80,2,15,Laptop,Electronics,13,0
+15,Customer_15,24,Female,Los Angeles,125512,29,1,25,Laptop,Fashion,9,0
+16,Customer_16,28,Male,New York,140151,1,8,24,Watch,Sports,19,0
+17,Customer_17,50,Female,Houston,59504,8,3,3,Watch,Electronics,5,1
+18,Customer_18,25,Female,Dallas,23561,41,7,9,Shoes,Sports,12,0
+19,Customer_19,41,Female,Dallas,133569,33,7,23,Headphones,Electronics,5,0
+20,Customer_20,44,Female,Dallas,116354,44,8,22,Watch,Sports,3,0
+21,Customer_21,31,Female,Houston,90592,99,5,15,Laptop,Sports,3,0
+22,Customer_22,56,Male,Los Angeles,72992,5,7,14,Headphones,Electronics,9,0
+23,Customer_23,49,Male,Dallas,20206,15,3,7,Shoes,Sports,4,0
+24,Customer_24,32,Male,Chicago,38141,23,7,13,Shoes,Electronics,11,0
+25,Customer_25,39,Female,Dallas,139324,36,7,27,Headphones,Sports,2,0
+26,Customer_26,23,Female,Los Angeles,129225,45,9,21,Watch,Fashion,12,0
+27,Customer_27,42,Female,Dallas,89163,84,7,28,Headphones,Sports,7,0
+28,Customer_28,44,Male,New York,145117,97,1,25,Phone,Electronics,13,0
+29,Customer_29,25,Male,Houston,75016,3,7,6,Laptop,Fashion,9,0
+30,Customer_30,59,Female,Dallas,139101,37,1,19,Watch,Sports,12,0
+31,Customer_31,58,Male,New York,86199,79,6,24,Phone,Sports,17,0
+32,Customer_32,56,Male,Dallas,71005,58,4,12,Watch,Electronics,2,0
+33,Customer_33,19,Female,Chicago,109474,56,1,27,Phone,Sports,2,0
+34,Customer_34,49,Female,Chicago,132859,54,7,5,Headphones,Electronics,1,0
+35,Customer_35,61,Male,Houston,75680,19,2,21,Headphones,Sports,6,0
+36,Customer_36,34,Male,Los Angeles,107455,68,7,11,Laptop,Sports,6,0
+37,Customer_37,23,Male,Dallas,87863,69,4,2,Shoes,Fashion,11,0
+38,Customer_38,23,Male,Houston,130078,16,1,9,Shoes,Fashion,16,0
+39,Customer_39,53,Female,Chicago,35708,3,4,28,Laptop,Electronics,19,0
+40,Customer_40,49,Male,Dallas,144249,67,3,20,Shoes,Sports,7,0
+41,Customer_41,35,Female,Houston,103763,33,8,7,Phone,Electronics,8,0
+42,Customer_42,40,Male,Houston,57504,11,9,25,Watch,Sports,10,0
+43,Customer_43,19,Female,Chicago,50306,7,9,20,Shoes,Sports,1,0
+44,Customer_44,49,Male,Los Angeles,123727,12,5,5,Shoes,Electronics,9,0
+45,Customer_45,33,Female,Dallas,27400,99,3,16,Headphones,Sports,3,0
+46,Customer_46,50,Male,Los Angeles,24499,24,6,24,Laptop,Electronics,11,0
+47,Customer_47,57,Female,New York,136336,72,4,6,Headphones,Fashion,3,0
+48,Customer_48,46,Male,Houston,146063,89,3,25,Watch,Sports,18,0
+49,Customer_49,52,Female,Chicago,66975,82,2,22,Phone,Sports,16,0
+50,Customer_50,21,Female,Los Angeles,70108,41,4,1,Shoes,Sports,1,0
+51,Customer_51,25,Female,Los Angeles,139181,21,4,24,Phone,Fashion,7,0
+52,Customer_52,29,Female,Houston,119522,17,1,16,Headphones,Sports,19,0
+53,Customer_53,62,Female,Chicago,65525,22,6,6,Headphones,Electronics,19,0
+54,Customer_54,47,Male,Houston,96213,8,2,21,Headphones,Sports,1,0
+55,Customer_55,36,Male,New York,149307,64,1,5,Headphones,Sports,4,0
+56,Customer_56,61,Female,Los Angeles,122946,64,1,17,Phone,Electronics,14,0
+57,Customer_57,58,Female,Los Angeles,56212,6,3,28,Shoes,Fashion,5,0
+58,Customer_58,48,Female,New York,38711,93,1,14,Shoes,Fashion,3,0
+59,Customer_59,38,Female,Los Angeles,86235,97,4,29,Shoes,Fashion,1,0
+60,Customer_60,59,Male,Los Angeles,138015,67,2,25,Shoes,Electronics,3,0
+61,Customer_61,49,Female,Houston,120199,46,8,18,Phone,Sports,15,0
+62,Customer_62,59,Female,Chicago,31093,23,2,27,Headphones,Fashion,2,0
+63,Customer_63,26,Male,New York,65017,17,8,1,Headphones,Electronics,11,1
+64,Customer_64,59,Female,Dallas,98069,48,7,29,Headphones,Fashion,3,0
+65,Customer_65,24,Male,Chicago,70993,25,8,13,Watch,Electronics,4,0
+66,Customer_66,63,Female,Dallas,90316,20,1,8,Shoes,Fashion,16,0
+67,Customer_67,32,Female,New York,96429,76,3,23,Phone,Electronics,2,0
+68,Customer_68,42,Female,Chicago,98657,32,7,22,Watch,Sports,17,0
+69,Customer_69,60,Female,Los Angeles,128211,42,6,15,Headphones,Fashion,5,0
+70,Customer_70,61,Female,Houston,133632,8,5,28,Shoes,Electronics,12,0
+71,Customer_71,49,Male,Houston,134692,68,6,13,Watch,Electronics,15,0
+72,Customer_72,33,Male,New York,100738,55,8,20,Headphones,Fashion,13,0
+73,Customer_73,36,Male,Chicago,122769,30,3,17,Headphones,Fashion,5,0
+74,Customer_74,29,Male,New York,52217,62,7,9,Watch,Sports,1,0
+75,Customer_75,42,Male,Chicago,86617,1,2,22,Headphones,Fashion,8,0
+76,Customer_76,39,Male,Dallas,76556,1,7,5,Phone,Sports,3,0
+77,Customer_77,39,Male,Chicago,105067,26,3,5,Shoes,Fashion,14,0
+78,Customer_78,22,Male,New York,29435,69,1,14,Phone,Sports,12,0
+79,Customer_79,53,Male,Chicago,63919,90,5,7,Phone,Sports,1,0
+80,Customer_80,27,Female,Dallas,76573,94,5,23,Laptop,Electronics,5,0
+81,Customer_81,36,Male,Chicago,117379,34,4,10,Phone,Fashion,1,0
+82,Customer_82,41,Male,New York,61975,69,4,16,Watch,Fashion,16,0
+83,Customer_83,49,Male,New York,124182,2,1,28,Watch,Fashion,12,0
+84,Customer_84,60,Male,Houston,92369,35,1,1,Watch,Fashion,5,0
+85,Customer_85,57,Female,Houston,123691,67,1,1,Laptop,Sports,10,0
+86,Customer_86,52,Male,New York,102986,44,2,29,Shoes,Sports,17,0
+87,Customer_87,58,Female,New York,114297,8,2,19,Phone,Fashion,7,0
+88,Customer_88,62,Female,Chicago,23267,58,5,18,Laptop,Electronics,11,0
+89,Customer_89,53,Male,New York,20412,36,9,21,Shoes,Fashion,10,0
+90,Customer_90,52,Male,New York,58756,73,8,3,Headphones,Electronics,16,0
+91,Customer_91,49,Male,Chicago,37955,82,1,7,Shoes,Electronics,5,0
+92,Customer_92,52,Male,New York,64811,55,7,25,Watch,Sports,9,0
+93,Customer_93,42,Female,Chicago,75069,17,1,20,Watch,Sports,13,0
+94,Customer_94,29,Female,Houston,86234,19,1,4,Laptop,Sports,9,1
+95,Customer_95,45,Female,Dallas,44466,76,9,7,Shoes,Sports,14,0
+96,Customer_96,64,Male,New York,71934,52,3,26,Laptop,Electronics,16,0
+97,Customer_97,42,Female,Chicago,106900,69,3,12,Watch,Fashion,4,0
+98,Customer_98,62,Male,Houston,138324,23,9,7,Laptop,Sports,10,0
+99,Customer_99,40,Male,Chicago,41689,39,5,3,Laptop,Electronics,11,0
+100,Customer_100,61,Female,Dallas,109930,18,9,10,Watch,Electronics,17,0
+101,Customer_101,26,Male,Dallas,97052,7,8,10,Headphones,Electronics,18,0
+102,Customer_102,54,Female,Dallas,108858,66,5,29,Laptop,Fashion,6,0
+103,Customer_103,34,Female,New York,46962,8,1,22,Phone,Fashion,7,0
+104,Customer_104,23,Male,Houston,57080,45,4,4,Laptop,Electronics,19,0
+105,Customer_105,27,Female,Chicago,92124,54,7,27,Phone,Electronics,19,0
+106,Customer_106,37,Male,New York,114246,67,2,28,Headphones,Electronics,8,0
+107,Customer_107,30,Male,Chicago,33116,39,1,3,Watch,Sports,17,0
+108,Customer_108,23,Female,Chicago,43960,56,1,6,Shoes,Sports,12,0
+109,Customer_109,38,Male,Dallas,131276,32,5,16,Shoes,Sports,11,0
+110,Customer_110,37,Female,Houston,96539,36,3,19,Headphones,Sports,18,0
+111,Customer_111,20,Male,New York,91726,49,1,21,Headphones,Fashion,16,0
+112,Customer_112,29,Male,Dallas,61430,57,8,6,Headphones,Sports,8,0
+113,Customer_113,25,Male,Chicago,29337,92,4,26,Laptop,Electronics,18,0
+114,Customer_114,53,Male,Chicago,53307,92,5,9,Headphones,Sports,17,0
+115,Customer_115,30,Female,Chicago,58088,33,5,20,Laptop,Fashion,16,0
+116,Customer_116,23,Female,Los Angeles,102844,13,3,29,Phone,Sports,18,0
+117,Customer_117,27,Male,Houston,76178,69,9,2,Shoes,Sports,18,0
+118,Customer_118,50,Female,New York,76570,5,7,24,Shoes,Sports,1,0
+119,Customer_119,38,Female,Los Angeles,120497,96,1,11,Watch,Fashion,17,0
+120,Customer_120,52,Male,Los Angeles,66540,33,2,9,Phone,Electronics,1,0
+121,Customer_121,34,Male,Chicago,20404,55,6,28,Laptop,Electronics,5,0
+122,Customer_122,40,Male,Los Angeles,118142,5,6,3,Headphones,Sports,5,1
+123,Customer_123,38,Female,Chicago,89172,37,3,17,Watch,Fashion,14,0
+124,Customer_124,30,Male,Los Angeles,141288,1,3,13,Headphones,Fashion,4,0
+125,Customer_125,49,Male,New York,41949,65,1,8,Laptop,Fashion,2,0
+126,Customer_126,43,Male,New York,56187,95,8,7,Laptop,Electronics,2,0
+127,Customer_127,18,Female,Chicago,81877,3,2,12,Shoes,Sports,12,0
+128,Customer_128,64,Male,Dallas,126884,94,9,17,Laptop,Sports,15,0
+129,Customer_129,56,Male,Dallas,21252,85,2,11,Phone,Fashion,6,0
+130,Customer_130,51,Male,Dallas,85215,98,6,18,Phone,Sports,18,0
+131,Customer_131,55,Female,New York,26941,79,3,2,Phone,Fashion,1,0
+132,Customer_132,34,Female,Los Angeles,117239,79,7,10,Shoes,Electronics,5,0
+133,Customer_133,27,Male,Dallas,123196,4,8,17,Shoes,Fashion,17,0
+134,Customer_134,51,Female,Los Angeles,39963,84,8,5,Phone,Fashion,6,0
+135,Customer_135,40,Male,Chicago,34388,66,3,15,Phone,Sports,16,0
+136,Customer_136,25,Male,New York,91774,75,6,16,Phone,Fashion,4,0
+137,Customer_137,20,Male,Chicago,130951,4,8,25,Shoes,Electronics,3,0
+138,Customer_138,36,Female,Los Angeles,53434,93,2,29,Watch,Fashion,5,0
+139,Customer_139,23,Female,Chicago,107505,92,6,21,Watch,Sports,1,0
+140,Customer_140,31,Male,New York,149668,12,2,17,Laptop,Electronics,13,0
+141,Customer_141,39,Female,New York,101818,73,9,15,Phone,Fashion,15,0
+142,Customer_142,53,Male,Chicago,148055,94,1,26,Laptop,Sports,1,0
+143,Customer_143,64,Male,Houston,79399,99,4,15,Phone,Fashion,14,0
+144,Customer_144,41,Female,Dallas,147449,28,7,14,Watch,Electronics,2,0
+145,Customer_145,24,Male,Chicago,36748,26,8,19,Watch,Fashion,3,0
+146,Customer_146,55,Female,Chicago,38030,23,2,26,Headphones,Fashion,3,0
+147,Customer_147,54,Male,New York,54674,15,9,23,Laptop,Fashion,10,0
+148,Customer_148,39,Male,Houston,21062,57,1,7,Laptop,Sports,12,0
+149,Customer_149,21,Female,New York,24632,17,4,25,Watch,Fashion,10,0
+150,Customer_150,39,Male,New York,93794,18,4,15,Headphones,Sports,2,0
+151,Customer_151,61,Female,New York,32910,8,8,17,Shoes,Electronics,19,0
+152,Customer_152,43,Female,Dallas,101449,41,5,6,Laptop,Electronics,2,0
+153,Customer_153,50,Male,Los Angeles,146394,56,6,5,Laptop,Sports,6,0
+154,Customer_154,26,Female,New York,21605,4,8,23,Shoes,Sports,3,0
+155,Customer_155,53,Male,Dallas,44818,31,8,5,Phone,Electronics,6,0
+156,Customer_156,23,Male,New York,142177,84,4,15,Laptop,Electronics,17,0
+157,Customer_157,32,Male,Los Angeles,132221,51,9,2,Phone,Electronics,11,0
+158,Customer_158,61,Female,Dallas,99239,26,3,13,Laptop,Sports,5,0
+159,Customer_159,36,Male,Los Angeles,26469,26,6,4,Phone,Sports,1,1
+160,Customer_160,31,Male,Chicago,65587,12,1,26,Headphones,Sports,6,0
+161,Customer_161,60,Male,Los Angeles,21828,11,4,13,Phone,Sports,3,0
+162,Customer_162,27,Female,Dallas,40128,6,2,24,Shoes,Sports,5,0
+163,Customer_163,57,Male,Dallas,107958,10,2,13,Shoes,Fashion,2,0
+164,Customer_164,34,Female,Los Angeles,54387,65,5,9,Laptop,Sports,9,0
+165,Customer_165,52,Female,Dallas,136682,15,8,6,Watch,Fashion,17,0
+166,Customer_166,28,Female,Houston,103524,62,2,14,Shoes,Sports,9,0
+167,Customer_167,18,Female,New York,85441,76,3,3,Phone,Fashion,8,0
+168,Customer_168,58,Male,Dallas,56159,22,8,11,Shoes,Fashion,5,0
+169,Customer_169,54,Female,New York,141101,60,3,21,Headphones,Sports,5,0
+170,Customer_170,62,Male,Chicago,39282,78,4,25,Watch,Fashion,10,0
+171,Customer_171,56,Male,Houston,104056,18,8,8,Laptop,Fashion,8,0
+172,Customer_172,55,Female,Chicago,113709,32,3,29,Headphones,Fashion,1,0
+173,Customer_173,34,Male,New York,107062,63,1,25,Shoes,Electronics,1,0
+174,Customer_174,57,Female,Dallas,31246,66,5,8,Laptop,Electronics,19,0
+175,Customer_175,20,Female,Dallas,31302,51,6,6,Watch,Electronics,7,0
+176,Customer_176,64,Female,Chicago,103122,72,4,15,Headphones,Sports,1,0
+177,Customer_177,53,Male,Houston,79379,94,7,27,Laptop,Fashion,6,0
+178,Customer_178,50,Female,Houston,117720,97,5,27,Shoes,Fashion,4,0
+179,Customer_179,27,Male,Los Angeles,39029,66,5,27,Phone,Electronics,1,0
+180,Customer_180,41,Female,Houston,66197,38,4,13,Headphones,Electronics,15,0
+181,Customer_181,64,Female,New York,121532,8,5,29,Shoes,Fashion,4,0
+182,Customer_182,48,Female,New York,121195,45,2,27,Laptop,Electronics,19,0
+183,Customer_183,60,Female,Dallas,59666,36,4,26,Shoes,Fashion,5,0
+184,Customer_184,23,Female,New York,91315,11,8,6,Phone,Sports,8,0
+185,Customer_185,42,Female,Houston,75318,47,8,18,Headphones,Sports,1,0
+186,Customer_186,21,Male,Chicago,76942,60,4,16,Shoes,Electronics,5,0
+187,Customer_187,45,Male,Chicago,80279,37,8,10,Headphones,Sports,9,0
+188,Customer_188,39,Female,Los Angeles,139797,51,8,9,Laptop,Electronics,11,0
+189,Customer_189,43,Female,New York,33718,1,5,21,Watch,Electronics,14,0
+190,Customer_190,18,Male,New York,67523,54,7,25,Shoes,Electronics,19,0
+191,Customer_191,26,Female,Dallas,139719,15,5,15,Headphones,Electronics,9,0
+192,Customer_192,43,Female,Houston,77545,52,9,21,Phone,Electronics,9,0
+193,Customer_193,43,Male,New York,60738,63,4,25,Phone,Electronics,11,0
+194,Customer_194,44,Female,Houston,93509,2,7,18,Watch,Electronics,2,0
+195,Customer_195,41,Male,Los Angeles,141178,17,3,22,Headphones,Fashion,7,0
+196,Customer_196,50,Female,Los Angeles,90835,70,5,24,Phone,Fashion,17,0
+197,Customer_197,45,Female,New York,57148,63,6,26,Laptop,Fashion,18,0
+198,Customer_198,37,Male,Dallas,123892,49,7,17,Watch,Electronics,9,0
+199,Customer_199,45,Female,Dallas,69840,20,6,22,Headphones,Sports,8,0
+200,Customer_200,47,Female,Dallas,141392,71,1,13,Laptop,Fashion,19,0
+201,Customer_201,62,Male,New York,44442,56,3,29,Shoes,Fashion,16,0
+202,Customer_202,31,Female,New York,113607,19,2,1,Headphones,Sports,19,1
+203,Customer_203,47,Female,New York,68302,66,6,28,Shoes,Fashion,6,0
+204,Customer_204,25,Female,New York,45522,63,4,1,Shoes,Electronics,7,0
+205,Customer_205,51,Female,New York,68770,32,3,14,Headphones,Sports,1,0
+206,Customer_206,46,Male,New York,132726,55,2,7,Phone,Electronics,8,0
+207,Customer_207,41,Male,Los Angeles,135520,57,7,3,Phone,Fashion,8,0
+208,Customer_208,45,Male,Dallas,76373,67,3,1,Laptop,Sports,15,0
+209,Customer_209,31,Female,New York,99111,34,3,24,Headphones,Electronics,14,0
+210,Customer_210,54,Female,New York,104458,16,4,20,Headphones,Sports,14,0
+211,Customer_211,27,Female,Chicago,133374,55,2,7,Headphones,Sports,7,0
+212,Customer_212,36,Female,Los Angeles,36032,23,5,19,Phone,Fashion,4,0
+213,Customer_213,18,Male,New York,70460,60,2,2,Watch,Electronics,15,0
+214,Customer_214,40,Male,Chicago,43236,20,2,3,Phone,Fashion,12,1
+215,Customer_215,47,Male,Los Angeles,136243,5,5,6,Phone,Sports,9,0
+216,Customer_216,39,Female,New York,82516,44,3,20,Shoes,Electronics,12,0
+217,Customer_217,63,Male,Los Angeles,49975,81,8,27,Shoes,Electronics,17,0
+218,Customer_218,19,Female,New York,48529,81,9,8,Laptop,Electronics,13,0
+219,Customer_219,60,Male,Houston,119608,73,6,22,Headphones,Electronics,14,0
+220,Customer_220,54,Female,Houston,136739,26,2,23,Headphones,Fashion,11,0
+221,Customer_221,53,Female,New York,76133,18,5,10,Headphones,Sports,9,0
+222,Customer_222,42,Male,New York,51653,34,1,5,Laptop,Electronics,6,0
+223,Customer_223,59,Male,Dallas,148377,76,7,21,Laptop,Fashion,6,0
+224,Customer_224,62,Female,New York,49402,40,2,12,Phone,Fashion,7,0
+225,Customer_225,38,Female,Chicago,113065,45,1,26,Watch,Electronics,14,0
+226,Customer_226,18,Male,New York,148575,2,6,11,Watch,Sports,19,0
+227,Customer_227,46,Male,Houston,41172,36,3,26,Headphones,Fashion,11,0
+228,Customer_228,56,Female,Chicago,140103,11,4,17,Watch,Fashion,8,0
+229,Customer_229,64,Female,Dallas,144130,54,2,23,Phone,Fashion,5,0
+230,Customer_230,37,Female,New York,109399,33,4,15,Phone,Fashion,19,0
+231,Customer_231,43,Female,Chicago,87298,81,2,9,Phone,Fashion,2,0
+232,Customer_232,34,Male,Chicago,21524,73,9,8,Shoes,Fashion,1,0
+233,Customer_233,42,Male,Houston,54008,61,8,10,Watch,Fashion,7,0
+234,Customer_234,61,Male,Los Angeles,44354,3,2,5,Shoes,Electronics,12,0
+235,Customer_235,29,Male,New York,95186,94,6,2,Headphones,Fashion,19,0
+236,Customer_236,34,Female,Dallas,111748,44,1,29,Watch,Sports,10,0
+237,Customer_237,29,Female,Dallas,56408,55,1,15,Shoes,Electronics,16,0
+238,Customer_238,34,Male,Chicago,110327,83,8,21,Watch,Fashion,5,0
+239,Customer_239,42,Female,Chicago,87957,80,6,8,Laptop,Sports,18,0
+240,Customer_240,43,Female,Chicago,82552,12,9,13,Phone,Sports,15,0
+241,Customer_241,40,Male,Chicago,47935,10,7,17,Phone,Sports,7,0
+242,Customer_242,26,Male,Dallas,64813,79,5,7,Watch,Electronics,19,0
+243,Customer_243,40,Male,Chicago,100559,72,2,27,Laptop,Fashion,18,0
+244,Customer_244,52,Female,Houston,56062,94,4,7,Headphones,Sports,18,0
+245,Customer_245,61,Male,Dallas,37850,17,8,3,Phone,Sports,13,1
+246,Customer_246,57,Female,Houston,98945,3,5,11,Laptop,Fashion,12,0
+247,Customer_247,21,Male,Chicago,60998,15,8,17,Shoes,Sports,13,0
+248,Customer_248,52,Male,Los Angeles,47345,33,2,23,Watch,Electronics,10,0
+249,Customer_249,30,Male,Houston,86081,30,7,13,Watch,Fashion,18,0
+250,Customer_250,56,Female,Dallas,68543,96,3,27,Headphones,Electronics,14,0
+251,Customer_251,61,Female,Houston,36371,29,1,29,Laptop,Sports,16,0
+252,Customer_252,37,Female,Chicago,105431,10,9,7,Headphones,Electronics,5,0
+253,Customer_253,62,Male,New York,30816,94,1,3,Phone,Electronics,14,0
+254,Customer_254,35,Female,New York,44951,30,2,4,Phone,Electronics,5,0
+255,Customer_255,63,Male,Los Angeles,60600,48,1,21,Laptop,Sports,15,0
+256,Customer_256,41,Female,Los Angeles,55400,15,1,25,Laptop,Sports,4,0
+257,Customer_257,54,Male,New York,117419,59,5,29,Shoes,Fashion,11,0
+258,Customer_258,63,Male,Los Angeles,117659,70,7,24,Laptop,Electronics,11,0
+259,Customer_259,24,Male,Chicago,49757,77,2,25,Shoes,Sports,4,0
+260,Customer_260,62,Male,Los Angeles,74842,72,4,29,Watch,Sports,14,0
+261,Customer_261,58,Female,New York,97129,98,9,26,Headphones,Electronics,17,0
+262,Customer_262,22,Female,Houston,129049,3,8,6,Watch,Electronics,5,0
+263,Customer_263,26,Male,Chicago,93781,47,7,17,Watch,Fashion,3,0
+264,Customer_264,35,Male,Chicago,82483,61,3,18,Phone,Electronics,17,0
+265,Customer_265,30,Female,Dallas,132855,3,3,6,Phone,Fashion,15,0
+266,Customer_266,54,Male,New York,80504,73,4,14,Shoes,Fashion,2,0
+267,Customer_267,45,Male,Dallas,37674,56,3,27,Phone,Electronics,9,0
+268,Customer_268,59,Male,Dallas,37602,25,2,12,Headphones,Sports,9,0
+269,Customer_269,28,Male,Los Angeles,66542,40,9,5,Headphones,Electronics,2,0
+270,Customer_270,22,Male,Los Angeles,45559,79,6,8,Phone,Electronics,16,0
+271,Customer_271,30,Male,Houston,132217,18,6,5,Shoes,Fashion,5,0
+272,Customer_272,62,Male,Los Angeles,106988,81,2,8,Laptop,Sports,19,0
+273,Customer_273,51,Male,Dallas,39129,67,8,8,Headphones,Sports,8,0
+274,Customer_274,41,Male,Dallas,138618,77,1,6,Shoes,Fashion,19,0
+275,Customer_275,58,Female,Dallas,137071,40,1,27,Shoes,Electronics,13,0
+276,Customer_276,59,Male,Houston,53130,45,9,21,Headphones,Fashion,4,0
+277,Customer_277,24,Male,Los Angeles,106206,27,6,28,Shoes,Electronics,5,0
+278,Customer_278,48,Male,New York,68874,45,9,19,Shoes,Sports,10,0
+279,Customer_279,48,Female,Dallas,125865,32,5,7,Laptop,Fashion,18,0
+280,Customer_280,49,Male,Chicago,38787,2,7,2,Shoes,Electronics,13,1
+281,Customer_281,34,Female,Los Angeles,80461,27,1,9,Laptop,Electronics,8,0
+282,Customer_282,52,Female,Houston,51966,98,8,13,Shoes,Fashion,16,0
+283,Customer_283,58,Female,Los Angeles,90981,83,7,10,Headphones,Sports,2,0
+284,Customer_284,39,Male,New York,81246,28,5,29,Watch,Sports,4,0
+285,Customer_285,21,Female,Los Angeles,92595,96,4,18,Watch,Fashion,17,0
+286,Customer_286,18,Male,Dallas,100395,22,1,10,Shoes,Sports,18,0
+287,Customer_287,52,Female,Dallas,87889,14,4,27,Shoes,Sports,12,0
+288,Customer_288,64,Female,Los Angeles,107046,29,1,6,Headphones,Sports,15,0
+289,Customer_289,51,Male,Houston,146879,51,7,26,Shoes,Fashion,14,0
+290,Customer_290,52,Male,Dallas,33025,29,4,17,Phone,Electronics,13,0
+291,Customer_291,46,Male,Dallas,117768,39,7,29,Headphones,Sports,11,0
+292,Customer_292,31,Male,Dallas,43411,32,2,15,Laptop,Sports,11,0
+293,Customer_293,45,Female,New York,42042,67,1,12,Shoes,Sports,15,0
+294,Customer_294,36,Female,Houston,101871,59,4,6,Phone,Sports,5,0
+295,Customer_295,51,Male,Houston,148386,1,6,15,Headphones,Sports,3,0
+296,Customer_296,35,Female,Chicago,46431,25,8,12,Laptop,Fashion,15,0
+297,Customer_297,63,Male,Los Angeles,43019,80,8,28,Headphones,Sports,17,0
+298,Customer_298,44,Female,Chicago,56444,53,8,15,Laptop,Fashion,14,0
+299,Customer_299,61,Male,Houston,105553,71,3,29,Laptop,Sports,3,0
+300,Customer_300,24,Male,Los Angeles,35251,46,9,14,Phone,Sports,17,0
+301,Customer_301,55,Male,Los Angeles,48541,84,4,9,Laptop,Fashion,16,0
+302,Customer_302,19,Male,New York,94744,60,6,22,Shoes,Fashion,8,0
+303,Customer_303,38,Female,Los Angeles,143274,64,1,8,Laptop,Electronics,18,0
+304,Customer_304,64,Male,Chicago,46589,64,2,14,Headphones,Fashion,6,0
+305,Customer_305,55,Female,Chicago,46143,11,9,1,Laptop,Fashion,9,1
+306,Customer_306,41,Male,Dallas,50087,11,6,19,Headphones,Sports,9,0
+307,Customer_307,49,Male,New York,63408,76,9,14,Phone,Electronics,15,0
+308,Customer_308,37,Female,Dallas,94319,54,6,28,Watch,Sports,1,0
+309,Customer_309,50,Male,Chicago,94441,40,2,28,Shoes,Sports,2,0
+310,Customer_310,47,Female,Dallas,26368,33,9,13,Shoes,Sports,1,0
+311,Customer_311,19,Female,Los Angeles,108652,26,6,7,Laptop,Fashion,6,0
+312,Customer_312,51,Female,New York,43398,90,2,15,Phone,Electronics,10,0
+313,Customer_313,28,Male,Chicago,29078,44,1,8,Phone,Sports,3,0
+314,Customer_314,26,Female,Los Angeles,69786,6,9,6,Shoes,Sports,7,0
+315,Customer_315,29,Female,Dallas,145150,32,9,18,Shoes,Electronics,8,0
+316,Customer_316,24,Female,New York,122215,50,4,15,Shoes,Fashion,11,0
+317,Customer_317,39,Male,New York,66163,80,4,6,Laptop,Sports,3,0
+318,Customer_318,29,Female,Chicago,76446,41,2,22,Headphones,Electronics,12,0
+319,Customer_319,36,Male,Chicago,145836,25,3,26,Shoes,Sports,14,0
+320,Customer_320,49,Female,New York,72579,45,8,29,Shoes,Electronics,19,0
+321,Customer_321,36,Female,Chicago,109899,82,6,18,Headphones,Sports,5,0
+322,Customer_322,20,Male,Houston,134015,56,9,27,Laptop,Electronics,10,0
+323,Customer_323,50,Male,Los Angeles,28946,35,6,15,Shoes,Sports,7,0
+324,Customer_324,41,Female,Houston,50027,49,5,26,Headphones,Sports,5,0
+325,Customer_325,41,Female,Dallas,98339,92,4,28,Watch,Fashion,18,0
+326,Customer_326,51,Female,Dallas,136400,51,9,4,Watch,Sports,4,0
+327,Customer_327,23,Female,Houston,63585,79,2,4,Headphones,Electronics,7,0
+328,Customer_328,29,Male,Los Angeles,32201,58,6,29,Laptop,Electronics,3,0
+329,Customer_329,32,Male,Houston,68364,18,8,21,Watch,Fashion,1,0
+330,Customer_330,47,Female,Chicago,47490,26,8,4,Laptop,Fashion,10,1
+331,Customer_331,54,Female,Los Angeles,127435,14,2,23,Phone,Electronics,5,0
+332,Customer_332,64,Female,New York,64965,41,6,28,Phone,Sports,14,0
+333,Customer_333,56,Male,Chicago,90135,89,4,2,Shoes,Electronics,6,0
+334,Customer_334,19,Female,Los Angeles,121520,89,9,28,Laptop,Fashion,3,0
+335,Customer_335,29,Male,Dallas,144132,5,1,8,Shoes,Electronics,4,0
+336,Customer_336,31,Male,New York,32588,23,3,22,Laptop,Electronics,16,0
+337,Customer_337,22,Male,Los Angeles,144873,93,9,1,Headphones,Electronics,8,0
+338,Customer_338,37,Male,Los Angeles,99530,76,1,25,Phone,Electronics,11,0
+339,Customer_339,54,Female,Houston,75204,47,5,12,Laptop,Fashion,17,0
+340,Customer_340,64,Female,Houston,121872,44,8,28,Laptop,Sports,15,0
+341,Customer_341,31,Male,New York,38309,61,4,18,Phone,Electronics,2,0
+342,Customer_342,46,Male,Chicago,86504,37,4,26,Laptop,Fashion,1,0
+343,Customer_343,22,Female,New York,59030,35,6,5,Laptop,Electronics,1,0
+344,Customer_344,41,Female,Los Angeles,29200,51,4,21,Phone,Fashion,11,0
+345,Customer_345,46,Male,Dallas,85661,98,9,18,Phone,Sports,7,0
+346,Customer_346,61,Female,Houston,140030,56,2,23,Phone,Electronics,6,0
+347,Customer_347,59,Female,New York,32115,23,4,16,Headphones,Electronics,8,0
+348,Customer_348,25,Female,Los Angeles,30225,85,1,23,Watch,Fashion,6,0
+349,Customer_349,43,Male,Chicago,57380,86,2,1,Laptop,Electronics,11,0
+350,Customer_350,34,Female,Los Angeles,108009,30,2,18,Watch,Fashion,8,0
+351,Customer_351,63,Male,New York,85838,76,8,25,Phone,Sports,4,0
+352,Customer_352,31,Male,Dallas,149824,1,3,16,Phone,Sports,16,0
+353,Customer_353,23,Female,Los Angeles,98916,90,2,18,Watch,Sports,9,0
+354,Customer_354,30,Male,Dallas,80576,41,9,16,Phone,Fashion,9,0
+355,Customer_355,21,Female,Chicago,138516,77,9,11,Headphones,Sports,2,0
+356,Customer_356,23,Female,Houston,134044,4,6,19,Watch,Electronics,2,0
+357,Customer_357,36,Female,Houston,93297,13,9,23,Phone,Sports,13,0
+358,Customer_358,24,Male,New York,123754,1,8,22,Shoes,Sports,15,0
+359,Customer_359,38,Male,Dallas,109152,76,7,15,Laptop,Fashion,19,0
+360,Customer_360,49,Female,Dallas,55643,93,9,1,Headphones,Sports,17,0
+361,Customer_361,28,Male,Los Angeles,116546,44,6,26,Phone,Sports,3,0
+362,Customer_362,26,Female,Los Angeles,96743,78,2,14,Headphones,Electronics,3,0
+363,Customer_363,19,Female,Chicago,42612,26,8,16,Watch,Electronics,6,0
+364,Customer_364,22,Male,Houston,112059,93,9,12,Laptop,Electronics,2,0
+365,Customer_365,60,Male,New York,73551,37,4,15,Laptop,Electronics,16,0
+366,Customer_366,60,Male,Dallas,46966,70,2,12,Shoes,Electronics,13,0
+367,Customer_367,64,Male,Chicago,44596,23,7,16,Phone,Electronics,15,0
+368,Customer_368,21,Male,Houston,76088,36,3,15,Laptop,Sports,13,0
+369,Customer_369,21,Female,Dallas,147445,19,2,14,Laptop,Fashion,16,0
+370,Customer_370,33,Male,Dallas,77716,52,3,8,Headphones,Electronics,10,0
+371,Customer_371,30,Male,Chicago,74691,30,2,2,Headphones,Fashion,4,0
+372,Customer_372,27,Male,Houston,120441,89,7,12,Phone,Fashion,7,0
+373,Customer_373,59,Male,Houston,92588,31,7,24,Laptop,Sports,10,0
+374,Customer_374,24,Female,Houston,139735,36,4,4,Laptop,Sports,1,0
+375,Customer_375,38,Female,Dallas,41675,45,7,22,Phone,Fashion,9,0
+376,Customer_376,59,Female,New York,72249,9,8,26,Phone,Sports,8,0
+377,Customer_377,44,Female,Dallas,91831,80,1,26,Phone,Sports,5,0
+378,Customer_378,53,Female,Chicago,140387,50,8,19,Headphones,Electronics,7,0
+379,Customer_379,53,Male,Dallas,56041,89,2,19,Laptop,Electronics,10,0
+380,Customer_380,64,Female,Houston,88576,55,2,5,Watch,Fashion,17,0
+381,Customer_381,38,Female,Dallas,135170,98,1,23,Shoes,Fashion,17,0
+382,Customer_382,52,Female,Houston,61621,48,5,15,Phone,Sports,7,0
+383,Customer_383,30,Female,New York,43711,11,9,14,Laptop,Electronics,2,0
+384,Customer_384,35,Male,New York,37727,35,7,21,Shoes,Fashion,3,0
+385,Customer_385,28,Male,Dallas,144457,39,9,17,Shoes,Sports,7,0
+386,Customer_386,43,Male,Chicago,129847,60,3,4,Shoes,Fashion,6,0
+387,Customer_387,63,Female,Dallas,96329,32,7,13,Phone,Sports,4,0
+388,Customer_388,26,Female,Chicago,131335,97,4,3,Phone,Electronics,8,0
+389,Customer_389,21,Female,Houston,74624,70,9,7,Laptop,Electronics,13,0
+390,Customer_390,22,Male,Chicago,92240,60,2,28,Laptop,Fashion,12,0
+391,Customer_391,55,Male,Los Angeles,56378,32,5,8,Shoes,Electronics,8,0
+392,Customer_392,20,Male,Los Angeles,144465,67,6,12,Phone,Electronics,6,0
+393,Customer_393,34,Male,Los Angeles,25249,87,2,6,Headphones,Fashion,3,0
+394,Customer_394,39,Male,Dallas,145281,87,4,8,Headphones,Sports,12,0
+395,Customer_395,46,Female,Houston,115673,36,5,13,Laptop,Fashion,15,0
+396,Customer_396,33,Female,Dallas,45592,55,9,23,Laptop,Fashion,12,0
+397,Customer_397,20,Male,Los Angeles,49328,16,8,20,Headphones,Electronics,16,0
+398,Customer_398,22,Male,Chicago,101437,23,3,8,Phone,Sports,8,0
+399,Customer_399,37,Male,New York,82711,65,9,21,Laptop,Electronics,6,0
+400,Customer_400,49,Male,Chicago,141237,82,8,7,Shoes,Sports,1,0
+401,Customer_401,51,Male,Houston,135700,16,6,20,Watch,Sports,14,0
+402,Customer_402,62,Female,Houston,36163,97,7,18,Headphones,Sports,2,0
+403,Customer_403,26,Male,Houston,104328,85,2,27,Phone,Electronics,1,0
+404,Customer_404,43,Female,Chicago,75114,67,4,23,Watch,Sports,4,0
+405,Customer_405,39,Male,Houston,84977,55,6,3,Phone,Sports,11,0
+406,Customer_406,59,Male,Los Angeles,30382,86,5,20,Headphones,Fashion,12,0
+407,Customer_407,62,Male,Chicago,117518,49,6,18,Watch,Sports,3,0
+408,Customer_408,33,Male,New York,96957,88,6,3,Headphones,Electronics,7,0
+409,Customer_409,38,Female,Chicago,115155,14,9,15,Headphones,Fashion,3,0
+410,Customer_410,35,Female,New York,26721,91,2,3,Watch,Fashion,14,0
+411,Customer_411,42,Female,New York,124211,82,9,2,Laptop,Sports,1,0
+412,Customer_412,33,Male,Dallas,138947,95,1,14,Phone,Fashion,14,0
+413,Customer_413,58,Female,Dallas,34716,52,3,3,Headphones,Electronics,6,0
+414,Customer_414,25,Male,New York,70200,13,5,2,Laptop,Electronics,2,1
+415,Customer_415,29,Female,Houston,37347,25,4,13,Shoes,Fashion,13,0
+416,Customer_416,46,Female,Chicago,94270,78,4,18,Laptop,Electronics,6,0
+417,Customer_417,40,Male,Chicago,137407,93,2,28,Shoes,Sports,19,0
+418,Customer_418,27,Female,New York,91966,5,3,2,Shoes,Sports,2,1
+419,Customer_419,48,Male,Dallas,75677,11,2,29,Watch,Sports,15,0
+420,Customer_420,52,Male,Houston,45032,87,3,9,Watch,Sports,9,0
+421,Customer_421,33,Female,Dallas,70331,62,3,7,Headphones,Electronics,16,0
+422,Customer_422,56,Male,Chicago,43291,97,4,4,Laptop,Electronics,8,0
+423,Customer_423,55,Male,Chicago,43312,52,4,4,Shoes,Sports,7,0
+424,Customer_424,52,Male,New York,77009,63,5,20,Phone,Sports,7,0
+425,Customer_425,24,Female,Dallas,116410,92,6,14,Headphones,Electronics,5,0
+426,Customer_426,19,Male,Chicago,124444,86,5,23,Watch,Electronics,6,0
+427,Customer_427,56,Male,Houston,93294,21,7,26,Phone,Fashion,5,0
+428,Customer_428,62,Female,Chicago,116320,13,5,26,Watch,Fashion,18,0
+429,Customer_429,52,Female,Houston,67076,45,4,17,Headphones,Sports,17,0
+430,Customer_430,43,Male,Houston,90331,11,5,20,Laptop,Sports,4,0
+431,Customer_431,52,Female,New York,45121,52,2,8,Watch,Sports,9,0
+432,Customer_432,38,Female,Los Angeles,48380,52,6,10,Laptop,Electronics,10,0
+433,Customer_433,26,Female,Los Angeles,128940,64,1,24,Headphones,Electronics,9,0
+434,Customer_434,57,Male,Dallas,124576,2,1,10,Shoes,Fashion,11,0
+435,Customer_435,39,Male,Chicago,147734,34,8,27,Headphones,Fashion,8,0
+436,Customer_436,40,Male,Dallas,43472,79,1,28,Phone,Fashion,13,0
+437,Customer_437,54,Female,New York,116722,69,1,23,Headphones,Electronics,8,0
+438,Customer_438,60,Male,New York,90476,72,9,23,Watch,Fashion,1,0
+439,Customer_439,41,Male,Chicago,27788,51,8,3,Headphones,Electronics,17,0
+440,Customer_440,48,Female,Houston,103588,20,5,8,Laptop,Sports,14,0
+441,Customer_441,36,Female,Los Angeles,68355,11,4,15,Phone,Sports,7,0
+442,Customer_442,22,Female,New York,145426,28,3,11,Phone,Electronics,5,0
+443,Customer_443,55,Male,New York,124797,96,8,10,Phone,Fashion,15,0
+444,Customer_444,57,Female,Chicago,98815,92,1,8,Shoes,Sports,9,0
+445,Customer_445,53,Male,Dallas,72161,79,2,3,Laptop,Fashion,4,0
+446,Customer_446,27,Female,Los Angeles,46189,41,9,26,Shoes,Sports,4,0
+447,Customer_447,30,Male,Chicago,45227,91,8,2,Phone,Fashion,16,0
+448,Customer_448,27,Female,Houston,29503,32,2,11,Headphones,Fashion,15,0
+449,Customer_449,26,Female,Dallas,145200,40,2,23,Phone,Fashion,8,0
+450,Customer_450,39,Male,Houston,58714,78,9,18,Laptop,Electronics,12,0
+451,Customer_451,38,Female,Houston,113471,51,1,24,Watch,Sports,3,0
+452,Customer_452,29,Male,Dallas,50841,32,7,7,Shoes,Sports,9,0
+453,Customer_453,38,Male,Houston,63950,18,5,13,Shoes,Sports,8,0
+454,Customer_454,49,Female,Dallas,118605,7,7,12,Shoes,Fashion,11,0
+455,Customer_455,42,Female,New York,114463,86,6,11,Watch,Fashion,13,0
+456,Customer_456,44,Female,Houston,105457,2,5,15,Phone,Fashion,18,0
+457,Customer_457,41,Female,Dallas,64638,79,3,23,Phone,Fashion,12,0
+458,Customer_458,50,Male,Dallas,77804,22,5,29,Laptop,Fashion,3,0
+459,Customer_459,47,Female,Dallas,28894,19,7,29,Laptop,Electronics,7,0
+460,Customer_460,25,Female,Dallas,124555,25,5,15,Watch,Fashion,10,0
+461,Customer_461,61,Female,Dallas,142041,16,8,1,Laptop,Fashion,5,1
+462,Customer_462,52,Female,Chicago,69666,65,4,8,Laptop,Electronics,10,0
+463,Customer_463,56,Female,Houston,142721,89,5,14,Phone,Fashion,2,0
+464,Customer_464,53,Female,Chicago,51656,13,9,20,Phone,Fashion,10,0
+465,Customer_465,34,Female,Los Angeles,39033,58,6,12,Laptop,Sports,14,0
+466,Customer_466,37,Male,Houston,135725,34,5,25,Laptop,Sports,11,0
+467,Customer_467,36,Female,Chicago,56751,95,7,6,Laptop,Fashion,5,0
+468,Customer_468,27,Male,Houston,102617,4,4,20,Watch,Sports,3,0
+469,Customer_469,57,Male,Houston,43705,37,6,21,Headphones,Fashion,7,0
+470,Customer_470,21,Male,Houston,79796,74,6,14,Shoes,Fashion,13,0
+471,Customer_471,21,Female,Houston,35379,17,7,7,Phone,Electronics,14,0
+472,Customer_472,21,Male,New York,89122,88,5,16,Watch,Fashion,2,0
+473,Customer_473,36,Female,Los Angeles,36029,82,3,28,Laptop,Fashion,17,0
+474,Customer_474,62,Male,Los Angeles,88926,83,6,24,Shoes,Sports,12,0
+475,Customer_475,48,Male,Dallas,86077,58,6,21,Headphones,Fashion,4,0
+476,Customer_476,50,Female,Los Angeles,134367,19,4,23,Phone,Sports,18,0
+477,Customer_477,62,Female,New York,119134,92,9,28,Laptop,Fashion,1,0
+478,Customer_478,64,Female,Los Angeles,79792,70,4,20,Shoes,Sports,15,0
+479,Customer_479,43,Male,Houston,120037,47,7,9,Headphones,Electronics,16,0
+480,Customer_480,30,Female,Los Angeles,127332,61,2,3,Phone,Fashion,11,0
+481,Customer_481,23,Male,New York,113808,94,6,13,Headphones,Fashion,17,0
+482,Customer_482,59,Male,Dallas,110106,51,5,19,Laptop,Fashion,3,0
+483,Customer_483,38,Female,Dallas,90553,69,5,20,Headphones,Fashion,10,0
+484,Customer_484,43,Female,Dallas,45279,5,4,6,Watch,Electronics,4,0
+485,Customer_485,18,Female,Chicago,49309,39,2,3,Laptop,Fashion,4,0
+486,Customer_486,61,Female,Los Angeles,62821,41,6,14,Shoes,Fashion,4,0
+487,Customer_487,59,Male,Chicago,43252,30,8,12,Watch,Fashion,7,0
+488,Customer_488,33,Female,Chicago,20162,55,8,10,Watch,Electronics,16,0
+489,Customer_489,23,Female,Chicago,146133,95,9,13,Watch,Fashion,12,0
+490,Customer_490,60,Female,New York,61800,45,4,24,Headphones,Electronics,18,0
+491,Customer_491,50,Male,Houston,38681,57,5,4,Phone,Fashion,7,0
+492,Customer_492,28,Female,Dallas,146021,15,2,24,Phone,Sports,15,0
+493,Customer_493,43,Female,Dallas,127439,71,5,10,Watch,Sports,12,0
+494,Customer_494,38,Male,Los Angeles,122263,14,9,5,Phone,Fashion,18,0
+495,Customer_495,54,Male,Los Angeles,48228,3,7,26,Phone,Fashion,17,0
+496,Customer_496,58,Male,Houston,38322,89,5,12,Headphones,Fashion,1,0
+497,Customer_497,39,Male,Los Angeles,27345,68,9,7,Phone,Electronics,1,0
+498,Customer_498,60,Female,Dallas,82032,24,2,28,Shoes,Sports,9,0
+499,Customer_499,51,Male,Houston,75718,86,1,17,Shoes,Fashion,6,0
+500,Customer_500,27,Male,Chicago,70669,70,2,1,Shoes,Fashion,5,0
+501,Customer_501,27,Male,Los Angeles,103457,22,9,2,Headphones,Electronics,2,1
+502,Customer_502,29,Female,Houston,96943,51,7,22,Shoes,Sports,15,0
+503,Customer_503,49,Male,Chicago,110023,38,3,19,Shoes,Fashion,7,0
+504,Customer_504,39,Male,New York,38708,20,4,14,Phone,Electronics,15,0
+505,Customer_505,45,Female,Los Angeles,92055,85,6,20,Watch,Electronics,14,0
+506,Customer_506,42,Male,Chicago,134586,40,1,2,Laptop,Electronics,3,0
+507,Customer_507,52,Female,New York,62951,44,1,10,Laptop,Sports,6,0
+508,Customer_508,60,Female,Houston,84166,52,7,25,Headphones,Fashion,19,0
+509,Customer_509,27,Male,Houston,26852,51,8,12,Laptop,Electronics,8,0
+510,Customer_510,54,Male,Chicago,142775,92,9,4,Phone,Sports,8,0
+511,Customer_511,59,Male,Dallas,26710,9,8,18,Watch,Sports,6,0
+512,Customer_512,20,Female,Los Angeles,97067,2,7,16,Laptop,Sports,13,0
+513,Customer_513,57,Male,Houston,85794,27,2,11,Watch,Fashion,6,0
+514,Customer_514,25,Male,Los Angeles,129472,92,1,23,Phone,Electronics,5,0
+515,Customer_515,47,Male,Houston,149951,48,5,4,Laptop,Fashion,6,0
+516,Customer_516,28,Female,Chicago,75661,19,9,12,Laptop,Fashion,14,0
+517,Customer_517,38,Male,Chicago,130454,16,1,13,Headphones,Sports,13,0
+518,Customer_518,48,Male,Dallas,76481,4,6,26,Laptop,Electronics,5,0
+519,Customer_519,42,Female,New York,29752,3,1,4,Phone,Sports,2,1
+520,Customer_520,45,Male,Los Angeles,44217,5,3,29,Headphones,Electronics,9,0
+521,Customer_521,61,Female,Dallas,29587,50,6,19,Shoes,Sports,11,0
+522,Customer_522,41,Male,Dallas,107489,47,9,21,Phone,Sports,2,0
+523,Customer_523,43,Female,Houston,66037,3,5,28,Laptop,Electronics,1,0
+524,Customer_524,58,Female,Chicago,45556,35,4,2,Phone,Electronics,19,0
+525,Customer_525,39,Male,Chicago,33230,82,9,23,Shoes,Fashion,17,0
+526,Customer_526,37,Male,Dallas,92516,11,3,1,Headphones,Fashion,16,1
+527,Customer_527,45,Male,Chicago,107969,66,3,8,Headphones,Fashion,15,0
+528,Customer_528,18,Female,Los Angeles,87494,70,9,20,Phone,Sports,8,0
+529,Customer_529,42,Male,Chicago,56598,87,3,4,Laptop,Fashion,15,0
+530,Customer_530,63,Female,Los Angeles,75077,15,5,3,Phone,Electronics,14,1
+531,Customer_531,26,Male,Chicago,75267,76,1,7,Watch,Sports,3,0
+532,Customer_532,50,Male,New York,70939,77,2,19,Watch,Fashion,6,0
+533,Customer_533,44,Female,Chicago,92954,91,7,27,Shoes,Electronics,2,0
+534,Customer_534,53,Male,Dallas,35223,46,6,14,Phone,Electronics,8,0
+535,Customer_535,37,Male,Houston,35037,35,3,14,Phone,Fashion,17,0
+536,Customer_536,43,Male,Houston,28472,40,8,14,Phone,Electronics,6,0
+537,Customer_537,63,Female,New York,54518,22,9,19,Watch,Fashion,19,0
+538,Customer_538,45,Male,Dallas,104866,42,3,9,Phone,Electronics,13,0
+539,Customer_539,36,Male,Houston,68454,78,9,27,Headphones,Electronics,15,0
+540,Customer_540,53,Male,Los Angeles,76307,14,8,6,Phone,Fashion,8,0
+541,Customer_541,42,Male,Dallas,63472,30,9,1,Phone,Fashion,14,0
+542,Customer_542,31,Female,Houston,148202,53,3,9,Phone,Fashion,9,0
+543,Customer_543,58,Male,Dallas,91363,68,8,2,Laptop,Sports,14,0
+544,Customer_544,33,Female,Houston,74869,41,8,23,Phone,Electronics,17,0
+545,Customer_545,63,Female,Los Angeles,71631,30,3,11,Headphones,Electronics,18,0
+546,Customer_546,37,Male,Los Angeles,87028,21,5,16,Shoes,Sports,5,0
+547,Customer_547,26,Male,Dallas,62946,44,1,21,Laptop,Fashion,9,0
+548,Customer_548,41,Female,New York,66403,35,1,2,Shoes,Sports,1,0
+549,Customer_549,57,Male,New York,131623,45,7,15,Phone,Electronics,12,0
+550,Customer_550,43,Male,Dallas,26581,76,9,19,Headphones,Sports,8,0
+551,Customer_551,46,Female,Houston,100404,51,6,20,Shoes,Fashion,19,0
+552,Customer_552,45,Male,New York,48803,55,7,28,Shoes,Fashion,4,0
+553,Customer_553,61,Female,Houston,107445,76,3,22,Headphones,Electronics,2,0
+554,Customer_554,18,Female,Chicago,120311,34,7,9,Headphones,Fashion,8,0
+555,Customer_555,42,Male,New York,62070,38,6,22,Phone,Electronics,18,0
+556,Customer_556,44,Female,New York,46512,61,6,26,Shoes,Fashion,8,0
+557,Customer_557,62,Female,Dallas,132082,65,9,29,Headphones,Sports,17,0
+558,Customer_558,62,Male,Dallas,115074,40,3,16,Headphones,Fashion,17,0
+559,Customer_559,63,Male,Houston,26796,61,6,17,Watch,Sports,17,0
+560,Customer_560,50,Female,Los Angeles,78557,8,4,28,Shoes,Electronics,7,0
+561,Customer_561,26,Male,Houston,36724,49,6,9,Headphones,Electronics,5,0
+562,Customer_562,38,Male,Houston,90448,41,1,24,Phone,Sports,19,0
+563,Customer_563,56,Male,Dallas,64602,39,7,9,Watch,Electronics,13,0
+564,Customer_564,30,Female,New York,42207,11,3,11,Phone,Fashion,14,0
+565,Customer_565,36,Female,Dallas,72780,1,8,12,Watch,Sports,12,0
+566,Customer_566,29,Female,Chicago,131175,72,5,13,Phone,Sports,16,0
+567,Customer_567,22,Male,Houston,42432,45,7,28,Phone,Electronics,8,0
+568,Customer_568,64,Male,Dallas,133816,91,7,13,Laptop,Electronics,17,0
+569,Customer_569,19,Male,Los Angeles,42190,84,2,18,Shoes,Fashion,4,0
+570,Customer_570,54,Male,New York,102909,33,4,18,Shoes,Sports,19,0
+571,Customer_571,50,Male,Houston,54542,28,8,20,Watch,Electronics,12,0
+572,Customer_572,19,Female,Dallas,64409,15,9,7,Phone,Fashion,9,0
+573,Customer_573,30,Female,New York,134889,66,3,11,Phone,Electronics,10,0
+574,Customer_574,26,Female,Chicago,94637,82,3,22,Phone,Sports,7,0
+575,Customer_575,44,Female,New York,66619,3,4,6,Watch,Fashion,2,0
+576,Customer_576,47,Female,Los Angeles,119932,38,3,16,Laptop,Sports,8,0
+577,Customer_577,52,Female,Los Angeles,42785,81,9,12,Laptop,Sports,11,0
+578,Customer_578,48,Male,Dallas,54624,55,5,21,Laptop,Sports,6,0
+579,Customer_579,35,Male,Houston,120123,21,6,11,Phone,Electronics,4,0
+580,Customer_580,55,Male,Houston,120962,45,7,9,Headphones,Fashion,12,0
+581,Customer_581,45,Female,Houston,62849,32,3,3,Phone,Electronics,12,0
+582,Customer_582,28,Male,New York,59758,41,7,8,Laptop,Fashion,16,0
+583,Customer_583,50,Male,New York,67775,57,6,4,Headphones,Electronics,7,0
+584,Customer_584,21,Male,Chicago,121665,56,5,7,Laptop,Electronics,5,0
+585,Customer_585,37,Male,Dallas,111703,65,1,15,Watch,Sports,19,0
+586,Customer_586,52,Male,Houston,134332,74,2,28,Headphones,Fashion,11,0
+587,Customer_587,55,Female,Chicago,64014,95,1,17,Phone,Sports,5,0
+588,Customer_588,29,Male,Los Angeles,99239,34,4,24,Laptop,Fashion,6,0
+589,Customer_589,62,Male,New York,115040,31,4,17,Shoes,Electronics,18,0
+590,Customer_590,20,Female,New York,125284,30,8,24,Laptop,Fashion,11,0
+591,Customer_591,44,Female,Los Angeles,90188,4,6,11,Headphones,Sports,10,0
+592,Customer_592,32,Female,Houston,97362,50,6,27,Headphones,Electronics,10,0
+593,Customer_593,40,Male,Dallas,141316,37,5,3,Laptop,Sports,6,0
+594,Customer_594,46,Female,New York,50403,18,9,17,Headphones,Sports,13,0
+595,Customer_595,62,Female,Los Angeles,40538,47,4,17,Watch,Fashion,16,0
+596,Customer_596,58,Female,New York,62261,68,5,5,Watch,Sports,17,0
+597,Customer_597,40,Male,New York,21932,34,6,21,Headphones,Fashion,19,0
+598,Customer_598,38,Female,Chicago,84386,42,2,13,Shoes,Sports,14,0
+599,Customer_599,18,Female,New York,102302,21,7,4,Laptop,Sports,3,1
+600,Customer_600,34,Female,Chicago,57772,98,4,19,Headphones,Sports,3,0
+601,Customer_601,41,Female,Houston,40219,82,8,22,Headphones,Sports,19,0
+602,Customer_602,22,Male,Houston,97988,85,8,28,Laptop,Fashion,17,0
+603,Customer_603,44,Male,New York,55428,36,6,19,Headphones,Fashion,2,0
+604,Customer_604,28,Male,Chicago,44842,54,6,21,Headphones,Electronics,7,0
+605,Customer_605,37,Female,Los Angeles,36859,5,1,24,Laptop,Sports,9,0
+606,Customer_606,36,Female,Dallas,86093,12,6,17,Phone,Electronics,16,0
+607,Customer_607,53,Female,Chicago,80011,52,6,23,Watch,Sports,6,0
+608,Customer_608,32,Male,Houston,78954,33,8,23,Laptop,Electronics,11,0
+609,Customer_609,31,Male,New York,32991,81,3,21,Phone,Electronics,18,0
+610,Customer_610,62,Female,Houston,41083,51,4,7,Phone,Fashion,3,0
+611,Customer_611,62,Male,New York,39503,73,8,20,Shoes,Fashion,17,0
+612,Customer_612,55,Female,New York,22384,97,8,19,Watch,Fashion,3,0
+613,Customer_613,49,Male,Houston,88026,69,7,16,Laptop,Fashion,11,0
+614,Customer_614,29,Female,Los Angeles,56674,54,5,16,Shoes,Sports,2,0
+615,Customer_615,47,Female,Chicago,31944,24,3,24,Shoes,Electronics,15,0
+616,Customer_616,43,Female,Chicago,47810,19,2,8,Headphones,Sports,17,0
+617,Customer_617,18,Male,Dallas,146439,71,7,3,Headphones,Fashion,4,0
+618,Customer_618,54,Male,Dallas,52792,37,1,15,Watch,Sports,13,0
+619,Customer_619,26,Female,Houston,62727,8,5,28,Headphones,Fashion,1,0
+620,Customer_620,40,Female,New York,40131,35,2,8,Headphones,Electronics,9,0
+621,Customer_621,28,Female,New York,41281,46,4,6,Shoes,Electronics,3,0
+622,Customer_622,36,Male,Houston,138343,3,2,13,Headphones,Electronics,6,0
+623,Customer_623,51,Female,Chicago,42031,66,8,17,Watch,Electronics,10,0
+624,Customer_624,19,Female,Chicago,76699,16,6,28,Watch,Sports,2,0
+625,Customer_625,48,Female,Houston,136185,13,8,15,Laptop,Fashion,2,0
+626,Customer_626,31,Male,Houston,145222,67,8,23,Laptop,Electronics,7,0
+627,Customer_627,58,Female,Dallas,136276,39,1,17,Shoes,Sports,13,0
+628,Customer_628,42,Female,New York,54324,19,5,19,Headphones,Sports,17,0
+629,Customer_629,37,Male,Chicago,36566,23,4,8,Phone,Fashion,18,0
+630,Customer_630,41,Male,Dallas,100909,50,4,21,Phone,Electronics,15,0
+631,Customer_631,40,Male,Chicago,66101,30,4,13,Headphones,Fashion,8,0
+632,Customer_632,51,Male,Houston,91121,12,7,14,Phone,Sports,18,0
+633,Customer_633,32,Male,Los Angeles,93463,98,9,12,Phone,Electronics,17,0
+634,Customer_634,55,Female,Chicago,109081,93,2,22,Watch,Fashion,17,0
+635,Customer_635,58,Female,New York,47990,88,2,8,Phone,Electronics,6,0
+636,Customer_636,45,Female,New York,141156,44,9,29,Laptop,Sports,11,0
+637,Customer_637,44,Male,New York,123032,65,3,9,Watch,Fashion,2,0
+638,Customer_638,32,Male,Houston,122827,68,4,18,Laptop,Sports,19,0
+639,Customer_639,29,Male,New York,63148,83,1,6,Phone,Electronics,19,0
+640,Customer_640,46,Male,Chicago,129988,17,7,26,Watch,Fashion,1,0
+641,Customer_641,27,Female,Houston,130395,91,9,24,Phone,Electronics,15,0
+642,Customer_642,30,Female,Los Angeles,114230,85,5,11,Headphones,Electronics,5,0
+643,Customer_643,64,Male,Houston,78272,24,1,4,Headphones,Sports,9,1
+644,Customer_644,29,Male,Houston,98356,84,3,19,Shoes,Electronics,5,0
+645,Customer_645,56,Male,Dallas,145737,17,5,22,Laptop,Fashion,9,0
+646,Customer_646,52,Male,Chicago,86914,47,2,14,Watch,Fashion,12,0
+647,Customer_647,35,Female,Los Angeles,74120,71,9,13,Laptop,Electronics,5,0
+648,Customer_648,26,Male,Los Angeles,44972,31,2,16,Watch,Sports,9,0
+649,Customer_649,39,Male,New York,72389,75,6,24,Phone,Fashion,1,0
+650,Customer_650,41,Male,Los Angeles,47747,87,2,9,Headphones,Fashion,8,0
+651,Customer_651,45,Female,Chicago,142118,36,2,3,Shoes,Sports,6,0
+652,Customer_652,57,Male,Dallas,134667,44,5,28,Shoes,Sports,1,0
+653,Customer_653,27,Female,Dallas,94083,21,3,13,Laptop,Sports,12,0
+654,Customer_654,41,Female,Dallas,77134,53,5,6,Shoes,Fashion,2,0
+655,Customer_655,27,Female,New York,62965,81,4,14,Laptop,Fashion,3,0
+656,Customer_656,29,Male,New York,44472,3,6,17,Watch,Electronics,11,0
+657,Customer_657,37,Male,Los Angeles,116664,60,6,1,Headphones,Electronics,16,0
+658,Customer_658,29,Male,New York,31950,81,8,28,Phone,Fashion,10,0
+659,Customer_659,54,Female,Houston,91354,47,9,2,Laptop,Fashion,6,0
+660,Customer_660,50,Female,New York,113574,96,5,25,Phone,Fashion,7,0
+661,Customer_661,30,Female,Chicago,71955,57,5,4,Phone,Electronics,7,0
+662,Customer_662,25,Female,New York,76547,51,9,11,Phone,Fashion,1,0
+663,Customer_663,62,Male,Los Angeles,47606,89,8,8,Watch,Electronics,4,0
+664,Customer_664,51,Male,Houston,65671,67,9,29,Watch,Sports,2,0
+665,Customer_665,43,Female,Chicago,51131,77,7,12,Phone,Fashion,4,0
+666,Customer_666,49,Male,Houston,132217,9,7,5,Shoes,Electronics,18,0
+667,Customer_667,34,Male,Chicago,146282,15,6,9,Laptop,Electronics,12,0
+668,Customer_668,62,Male,Dallas,80614,57,9,10,Watch,Electronics,19,0
+669,Customer_669,57,Male,Dallas,108330,77,5,8,Watch,Electronics,4,0
+670,Customer_670,64,Female,Dallas,74254,95,1,17,Headphones,Electronics,6,0
+671,Customer_671,48,Female,New York,52983,54,9,15,Headphones,Sports,9,0
+672,Customer_672,22,Female,Dallas,139469,26,1,18,Headphones,Fashion,9,0
+673,Customer_673,55,Male,New York,67562,54,1,18,Shoes,Sports,2,0
+674,Customer_674,22,Female,Houston,67118,96,5,14,Watch,Fashion,6,0
+675,Customer_675,31,Male,Los Angeles,84805,62,6,18,Shoes,Sports,10,0
+676,Customer_676,46,Male,Chicago,63309,13,3,6,Shoes,Sports,8,0
+677,Customer_677,28,Female,Houston,97227,33,1,16,Watch,Sports,13,0
+678,Customer_678,33,Male,Los Angeles,67153,11,6,9,Laptop,Sports,4,0
+679,Customer_679,43,Female,New York,79234,48,8,27,Laptop,Electronics,12,0
+680,Customer_680,40,Male,New York,107178,89,2,19,Watch,Fashion,6,0
+681,Customer_681,61,Female,Houston,143765,82,6,4,Watch,Fashion,19,0
+682,Customer_682,60,Male,Houston,45372,59,2,17,Watch,Fashion,11,0
+683,Customer_683,25,Male,Dallas,44820,80,2,2,Headphones,Electronics,13,0
+684,Customer_684,47,Male,Los Angeles,38793,8,4,15,Shoes,Electronics,1,0
+685,Customer_685,37,Female,Dallas,76746,39,1,27,Headphones,Sports,18,0
+686,Customer_686,26,Male,Houston,107893,93,6,12,Phone,Fashion,5,0
+687,Customer_687,45,Female,Dallas,42601,36,5,28,Watch,Fashion,10,0
+688,Customer_688,59,Male,Houston,39710,43,5,24,Headphones,Fashion,8,0
+689,Customer_689,44,Female,Houston,104289,55,8,16,Headphones,Sports,5,0
+690,Customer_690,30,Male,New York,101050,93,3,12,Watch,Fashion,13,0
+691,Customer_691,44,Female,Los Angeles,32297,9,6,24,Laptop,Electronics,2,0
+692,Customer_692,24,Female,Los Angeles,148498,1,9,29,Watch,Sports,17,0
+693,Customer_693,47,Male,Los Angeles,48482,84,4,21,Phone,Sports,3,0
+694,Customer_694,62,Female,New York,126082,91,1,18,Watch,Electronics,18,0
+695,Customer_695,43,Female,Dallas,83811,65,2,1,Shoes,Fashion,13,0
+696,Customer_696,22,Male,Houston,50099,87,9,9,Shoes,Electronics,1,0
+697,Customer_697,62,Female,Dallas,107440,22,2,24,Headphones,Fashion,9,0
+698,Customer_698,38,Female,Dallas,104700,68,5,11,Phone,Fashion,3,0
+699,Customer_699,62,Male,Chicago,79979,26,3,19,Watch,Fashion,7,0
+700,Customer_700,38,Male,Houston,109390,71,8,5,Phone,Fashion,14,0
+701,Customer_701,62,Female,Houston,22179,23,4,15,Phone,Fashion,8,0
+702,Customer_702,45,Male,New York,59464,19,7,14,Laptop,Electronics,14,0
+703,Customer_703,32,Female,Dallas,113688,91,4,26,Headphones,Sports,3,0
+704,Customer_704,41,Male,Dallas,120772,1,3,15,Laptop,Electronics,8,0
+705,Customer_705,46,Male,Dallas,34270,61,4,2,Headphones,Fashion,10,0
+706,Customer_706,40,Male,Chicago,104995,67,2,25,Watch,Electronics,13,0
+707,Customer_707,23,Male,Chicago,36964,95,5,9,Watch,Sports,5,0
+708,Customer_708,56,Male,Dallas,81240,10,8,7,Laptop,Sports,6,0
+709,Customer_709,39,Male,Dallas,105076,61,4,3,Phone,Sports,15,0
+710,Customer_710,53,Female,Chicago,95715,92,6,19,Phone,Electronics,15,0
+711,Customer_711,47,Female,Dallas,105160,69,7,26,Laptop,Electronics,5,0
+712,Customer_712,64,Male,Los Angeles,43064,27,3,14,Watch,Sports,4,0
+713,Customer_713,38,Female,Houston,130118,16,8,22,Phone,Sports,8,0
+714,Customer_714,27,Male,New York,35088,16,7,10,Phone,Fashion,2,0
+715,Customer_715,49,Male,New York,117022,9,1,11,Laptop,Electronics,10,0
+716,Customer_716,64,Male,Chicago,129269,17,4,16,Phone,Sports,5,0
+717,Customer_717,53,Male,Los Angeles,51845,65,9,19,Phone,Fashion,17,0
+718,Customer_718,32,Male,Dallas,30728,88,2,8,Laptop,Electronics,7,0
+719,Customer_719,40,Male,Dallas,87450,70,1,15,Shoes,Sports,7,0
+720,Customer_720,58,Female,Houston,53276,57,1,2,Laptop,Fashion,9,0
+721,Customer_721,20,Female,Chicago,41644,70,6,20,Shoes,Sports,17,0
+722,Customer_722,34,Female,Chicago,142430,49,7,1,Laptop,Sports,3,0
+723,Customer_723,35,Male,New York,95225,15,4,4,Watch,Sports,17,1
+724,Customer_724,57,Female,New York,90482,43,4,3,Laptop,Electronics,14,0
+725,Customer_725,21,Female,New York,129369,33,2,29,Headphones,Electronics,19,0
+726,Customer_726,36,Female,Los Angeles,90533,97,1,8,Headphones,Electronics,1,0
+727,Customer_727,30,Male,Dallas,136164,27,6,8,Watch,Sports,16,0
+728,Customer_728,29,Male,Chicago,87391,62,3,19,Laptop,Sports,16,0
+729,Customer_729,48,Female,Los Angeles,24986,43,9,20,Shoes,Fashion,4,0
+730,Customer_730,39,Male,Houston,145355,23,2,24,Headphones,Fashion,19,0
+731,Customer_731,20,Female,New York,106328,72,7,14,Headphones,Fashion,18,0
+732,Customer_732,33,Female,Los Angeles,44335,83,3,18,Shoes,Sports,8,0
+733,Customer_733,28,Male,Dallas,92827,97,1,12,Laptop,Fashion,5,0
+734,Customer_734,50,Female,Chicago,117562,12,1,6,Phone,Fashion,5,0
+735,Customer_735,50,Male,Los Angeles,30808,28,5,22,Phone,Electronics,18,0
+736,Customer_736,19,Male,Dallas,138639,19,6,5,Laptop,Electronics,15,0
+737,Customer_737,37,Male,Houston,27846,68,1,13,Phone,Fashion,7,0
+738,Customer_738,46,Male,Los Angeles,101486,87,7,19,Headphones,Electronics,18,0
+739,Customer_739,25,Male,New York,100702,74,9,25,Phone,Electronics,10,0
+740,Customer_740,22,Female,New York,75312,66,6,26,Laptop,Sports,9,0
+741,Customer_741,44,Female,Chicago,21988,82,4,9,Watch,Sports,17,0
+742,Customer_742,51,Female,Dallas,146155,71,3,10,Watch,Sports,3,0
+743,Customer_743,55,Female,Chicago,61167,2,8,10,Watch,Sports,11,0
+744,Customer_744,44,Male,Los Angeles,117718,39,6,20,Phone,Fashion,9,0
+745,Customer_745,52,Female,Los Angeles,131541,20,3,20,Shoes,Sports,15,0
+746,Customer_746,39,Female,Chicago,36193,30,5,2,Shoes,Fashion,3,0
+747,Customer_747,49,Male,Houston,148133,79,9,1,Headphones,Sports,16,0
+748,Customer_748,19,Female,Dallas,65800,59,4,27,Phone,Fashion,4,0
+749,Customer_749,32,Male,Dallas,94816,83,9,10,Laptop,Sports,19,0
+750,Customer_750,53,Male,New York,143439,21,8,22,Shoes,Electronics,2,0
+751,Customer_751,62,Male,New York,104381,25,1,17,Watch,Electronics,4,0
+752,Customer_752,36,Male,Houston,98854,49,9,4,Headphones,Electronics,1,0
+753,Customer_753,63,Female,Dallas,126121,36,9,13,Headphones,Electronics,10,0
+754,Customer_754,55,Male,Chicago,141759,32,6,16,Phone,Electronics,17,0
+755,Customer_755,52,Female,Chicago,123241,27,6,18,Headphones,Electronics,15,0
+756,Customer_756,43,Male,Dallas,80686,4,9,27,Shoes,Fashion,19,0
+757,Customer_757,58,Female,Los Angeles,49943,92,1,11,Laptop,Electronics,10,0
+758,Customer_758,40,Male,Dallas,24017,84,8,7,Shoes,Electronics,15,0
+759,Customer_759,63,Male,Houston,82943,52,1,25,Phone,Sports,5,0
+760,Customer_760,28,Male,New York,137034,48,2,8,Headphones,Sports,18,0
+761,Customer_761,33,Male,Houston,47586,62,1,11,Headphones,Electronics,18,0
+762,Customer_762,35,Female,Chicago,54397,48,7,10,Laptop,Fashion,6,0
+763,Customer_763,30,Female,Los Angeles,80030,19,4,27,Phone,Electronics,14,0
+764,Customer_764,44,Female,Houston,96162,74,6,1,Laptop,Fashion,14,0
+765,Customer_765,23,Male,Chicago,116007,51,1,9,Watch,Fashion,11,0
+766,Customer_766,45,Male,New York,28024,39,1,28,Shoes,Sports,1,0
+767,Customer_767,38,Female,Los Angeles,111829,37,9,18,Headphones,Electronics,2,0
+768,Customer_768,57,Male,Chicago,143324,58,6,26,Watch,Sports,4,0
+769,Customer_769,39,Male,Houston,113809,37,2,2,Watch,Electronics,11,0
+770,Customer_770,24,Male,Dallas,146649,57,4,22,Laptop,Sports,11,0
+771,Customer_771,32,Male,Chicago,49493,88,4,28,Watch,Fashion,1,0
+772,Customer_772,18,Male,Chicago,45398,3,6,18,Shoes,Electronics,6,0
+773,Customer_773,27,Male,Chicago,51781,85,5,17,Phone,Fashion,18,0
+774,Customer_774,52,Female,Los Angeles,51174,67,4,19,Shoes,Sports,4,0
+775,Customer_775,44,Female,Los Angeles,32356,1,4,12,Headphones,Electronics,10,0
+776,Customer_776,41,Female,Dallas,23606,25,5,29,Phone,Electronics,13,0
+777,Customer_777,53,Female,Houston,131926,46,7,5,Headphones,Fashion,14,0
+778,Customer_778,50,Female,Houston,124425,49,7,16,Watch,Sports,17,0
+779,Customer_779,62,Male,Los Angeles,144116,61,9,6,Phone,Electronics,3,0
+780,Customer_780,22,Female,Chicago,76358,22,9,22,Phone,Sports,10,0
+781,Customer_781,20,Male,Houston,52854,81,7,16,Watch,Fashion,9,0
+782,Customer_782,49,Male,Houston,131900,37,7,13,Headphones,Fashion,14,0
+783,Customer_783,57,Female,Chicago,52115,23,1,23,Shoes,Fashion,2,0
+784,Customer_784,50,Female,Dallas,143364,6,2,22,Phone,Fashion,17,0
+785,Customer_785,27,Female,Dallas,90269,32,3,14,Watch,Electronics,15,0
+786,Customer_786,59,Male,Houston,145947,36,2,9,Watch,Sports,11,0
+787,Customer_787,36,Female,New York,112365,39,7,15,Laptop,Electronics,15,0
+788,Customer_788,60,Male,Los Angeles,23453,28,8,8,Watch,Electronics,9,0
+789,Customer_789,20,Male,Los Angeles,35534,33,1,19,Headphones,Sports,10,0
+790,Customer_790,51,Male,Dallas,148935,47,1,29,Watch,Sports,19,0
+791,Customer_791,64,Male,Dallas,122540,1,2,29,Laptop,Sports,13,0
+792,Customer_792,46,Male,Los Angeles,30799,49,5,29,Watch,Fashion,7,0
+793,Customer_793,30,Male,Dallas,104607,88,1,7,Shoes,Sports,5,0
+794,Customer_794,56,Male,Dallas,81744,67,7,26,Laptop,Sports,1,0
+795,Customer_795,42,Male,New York,136464,62,1,11,Watch,Electronics,3,0
+796,Customer_796,49,Male,Chicago,60142,29,5,11,Watch,Sports,16,0
+797,Customer_797,18,Male,Houston,149048,54,9,24,Headphones,Sports,16,0
+798,Customer_798,24,Female,Houston,47048,51,6,9,Phone,Sports,14,0
+799,Customer_799,58,Female,Houston,31676,83,3,2,Phone,Sports,13,0
+800,Customer_800,47,Male,Houston,24994,11,5,14,Headphones,Sports,8,0
+801,Customer_801,39,Male,Houston,43185,51,2,8,Shoes,Fashion,6,0
+802,Customer_802,32,Female,Los Angeles,22763,57,8,4,Shoes,Fashion,17,0
+803,Customer_803,62,Male,Los Angeles,57548,82,2,13,Shoes,Fashion,15,0
+804,Customer_804,20,Male,Los Angeles,69683,64,3,19,Headphones,Sports,14,0
+805,Customer_805,28,Female,Dallas,42335,40,7,4,Phone,Electronics,11,0
+806,Customer_806,26,Male,Houston,140927,91,2,17,Laptop,Electronics,2,0
+807,Customer_807,25,Male,Houston,75612,79,9,4,Phone,Electronics,9,0
+808,Customer_808,62,Male,Chicago,36633,58,5,16,Laptop,Sports,7,0
+809,Customer_809,52,Male,Houston,78847,58,4,17,Phone,Sports,5,0
+810,Customer_810,26,Male,Dallas,140018,64,7,28,Watch,Fashion,6,0
+811,Customer_811,40,Female,Houston,55740,58,1,16,Phone,Electronics,3,0
+812,Customer_812,54,Male,Chicago,136500,64,4,10,Laptop,Electronics,10,0
+813,Customer_813,25,Female,Houston,104811,42,6,16,Shoes,Electronics,8,0
+814,Customer_814,19,Female,Chicago,82522,57,8,13,Phone,Electronics,12,0
+815,Customer_815,19,Male,New York,61609,44,1,26,Headphones,Sports,18,0
+816,Customer_816,49,Male,Dallas,92075,90,7,18,Headphones,Electronics,17,0
+817,Customer_817,64,Female,Chicago,36767,62,6,25,Laptop,Electronics,3,0
+818,Customer_818,49,Female,New York,71877,67,1,13,Phone,Fashion,14,0
+819,Customer_819,39,Female,Dallas,134444,27,4,7,Shoes,Fashion,10,0
+820,Customer_820,23,Female,Houston,72198,53,4,23,Shoes,Sports,5,0
+821,Customer_821,25,Female,Los Angeles,42867,76,1,28,Shoes,Electronics,1,0
+822,Customer_822,38,Female,Houston,23748,63,6,6,Phone,Sports,3,0
+823,Customer_823,23,Male,Los Angeles,91246,5,8,14,Watch,Fashion,14,0
+824,Customer_824,30,Female,Chicago,132314,29,7,8,Watch,Sports,6,0
+825,Customer_825,50,Female,Dallas,140721,2,8,11,Shoes,Fashion,6,0
+826,Customer_826,60,Male,Dallas,55503,27,4,12,Headphones,Fashion,10,0
+827,Customer_827,33,Male,Houston,70626,91,3,15,Shoes,Electronics,13,0
+828,Customer_828,38,Male,Los Angeles,83344,35,4,11,Headphones,Sports,19,0
+829,Customer_829,39,Male,New York,45525,75,5,3,Headphones,Sports,6,0
+830,Customer_830,49,Male,Houston,146366,78,8,18,Headphones,Sports,4,0
+831,Customer_831,33,Female,New York,140735,55,3,3,Headphones,Electronics,5,0
+832,Customer_832,21,Male,New York,118132,10,3,25,Shoes,Fashion,19,0
+833,Customer_833,36,Male,Dallas,30922,66,9,20,Headphones,Sports,11,0
+834,Customer_834,22,Female,Dallas,25741,98,7,28,Watch,Fashion,5,0
+835,Customer_835,59,Male,Dallas,130130,21,2,4,Laptop,Electronics,6,1
+836,Customer_836,35,Male,Los Angeles,99768,14,2,27,Watch,Sports,11,0
+837,Customer_837,58,Male,Chicago,145204,44,5,23,Shoes,Fashion,9,0
+838,Customer_838,18,Female,Houston,49877,74,6,19,Phone,Sports,7,0
+839,Customer_839,39,Female,Los Angeles,142115,65,8,12,Shoes,Fashion,18,0
+840,Customer_840,50,Male,New York,43470,81,2,20,Phone,Sports,11,0
+841,Customer_841,37,Female,Dallas,134894,12,8,22,Headphones,Fashion,6,0
+842,Customer_842,47,Male,New York,88226,28,8,26,Shoes,Fashion,13,0
+843,Customer_843,55,Female,Los Angeles,39404,66,5,17,Watch,Fashion,2,0
+844,Customer_844,57,Male,Dallas,73027,54,8,12,Phone,Electronics,11,0
+845,Customer_845,57,Female,Houston,96949,20,8,29,Laptop,Electronics,17,0
+846,Customer_846,33,Male,New York,41119,84,4,23,Watch,Electronics,14,0
+847,Customer_847,44,Female,Los Angeles,98653,7,8,16,Laptop,Sports,9,0
+848,Customer_848,59,Female,Chicago,84418,51,4,5,Phone,Fashion,17,0
+849,Customer_849,25,Female,Los Angeles,66830,95,7,25,Watch,Sports,15,0
+850,Customer_850,56,Male,Chicago,47230,94,4,28,Laptop,Sports,12,0
+851,Customer_851,28,Male,New York,98768,17,3,14,Headphones,Electronics,2,0
+852,Customer_852,37,Male,New York,107985,71,2,27,Shoes,Electronics,18,0
+853,Customer_853,54,Male,Dallas,52101,88,4,15,Watch,Sports,3,0
+854,Customer_854,61,Male,New York,77124,40,8,8,Headphones,Fashion,8,0
+855,Customer_855,47,Male,New York,140714,64,8,29,Shoes,Electronics,10,0
+856,Customer_856,30,Male,Chicago,122438,28,1,4,Headphones,Sports,4,1
+857,Customer_857,48,Male,Chicago,136836,26,6,4,Shoes,Fashion,18,1
+858,Customer_858,40,Female,Dallas,124383,38,8,24,Shoes,Electronics,2,0
+859,Customer_859,27,Male,Los Angeles,147006,11,5,6,Watch,Fashion,8,0
+860,Customer_860,40,Male,Los Angeles,39583,24,3,12,Laptop,Electronics,17,0
+861,Customer_861,59,Male,Los Angeles,39520,95,9,23,Laptop,Sports,2,0
+862,Customer_862,35,Male,Los Angeles,135464,22,9,16,Phone,Fashion,19,0
+863,Customer_863,59,Male,Dallas,74219,40,1,15,Laptop,Fashion,15,0
+864,Customer_864,30,Male,Los Angeles,58862,63,7,7,Laptop,Fashion,17,0
+865,Customer_865,43,Male,Chicago,121407,9,8,20,Watch,Sports,18,0
+866,Customer_866,61,Male,Houston,69996,80,9,12,Headphones,Sports,6,0
+867,Customer_867,52,Female,New York,37618,60,7,25,Shoes,Fashion,16,0
+868,Customer_868,21,Female,Dallas,43569,16,7,7,Watch,Fashion,8,0
+869,Customer_869,23,Female,Chicago,54700,81,1,5,Phone,Sports,19,0
+870,Customer_870,56,Female,Dallas,33900,60,6,4,Shoes,Fashion,8,0
+871,Customer_871,45,Male,Los Angeles,68920,77,6,6,Watch,Fashion,3,0
+872,Customer_872,33,Female,Los Angeles,109499,3,6,2,Headphones,Electronics,6,1
+873,Customer_873,31,Female,Houston,92391,72,9,6,Phone,Fashion,3,0
+874,Customer_874,48,Female,Chicago,113065,3,1,27,Shoes,Fashion,5,0
+875,Customer_875,48,Female,Dallas,77021,52,9,9,Laptop,Sports,7,0
+876,Customer_876,62,Male,New York,40862,22,4,13,Phone,Electronics,10,0
+877,Customer_877,30,Female,Dallas,117905,49,4,20,Laptop,Fashion,17,0
+878,Customer_878,32,Female,Los Angeles,62933,36,1,1,Headphones,Sports,13,0
+879,Customer_879,44,Male,Chicago,133936,24,8,18,Shoes,Sports,13,0
+880,Customer_880,43,Male,Los Angeles,125750,46,8,8,Laptop,Fashion,15,0
+881,Customer_881,45,Male,Dallas,96474,13,7,5,Headphones,Electronics,16,0
+882,Customer_882,34,Male,Chicago,102806,2,6,18,Watch,Electronics,7,0
+883,Customer_883,63,Male,Chicago,114220,96,2,29,Headphones,Fashion,18,0
+884,Customer_884,34,Female,Houston,121132,43,5,21,Headphones,Fashion,8,0
+885,Customer_885,27,Male,Dallas,132082,15,9,20,Watch,Fashion,12,0
+886,Customer_886,47,Female,Los Angeles,124926,53,7,20,Watch,Electronics,1,0
+887,Customer_887,64,Female,Los Angeles,87384,52,9,22,Shoes,Sports,1,0
+888,Customer_888,26,Female,Houston,94795,99,2,16,Laptop,Fashion,15,0
+889,Customer_889,25,Female,Los Angeles,83627,97,9,25,Watch,Sports,8,0
+890,Customer_890,57,Male,Houston,38074,62,1,11,Headphones,Electronics,10,0
+891,Customer_891,48,Female,Dallas,36061,11,7,11,Shoes,Fashion,17,0
+892,Customer_892,57,Male,New York,136192,32,5,21,Laptop,Electronics,6,0
+893,Customer_893,62,Female,Dallas,65397,50,6,5,Headphones,Sports,19,0
+894,Customer_894,52,Male,Houston,90453,72,9,17,Watch,Fashion,19,0
+895,Customer_895,19,Female,Houston,112298,88,1,21,Shoes,Fashion,8,0
+896,Customer_896,36,Female,Dallas,54642,28,1,6,Watch,Sports,6,0
+897,Customer_897,54,Female,Houston,21051,66,6,23,Phone,Sports,19,0
+898,Customer_898,60,Male,New York,76563,68,6,26,Watch,Fashion,4,0
+899,Customer_899,49,Male,Chicago,71257,13,4,26,Laptop,Fashion,17,0
+900,Customer_900,52,Male,Houston,55944,60,3,26,Phone,Fashion,14,0
+901,Customer_901,35,Female,Los Angeles,109959,56,1,10,Watch,Sports,16,0
+902,Customer_902,33,Male,Houston,52551,97,8,24,Laptop,Electronics,18,0
+903,Customer_903,33,Male,New York,68003,38,9,15,Laptop,Sports,12,0
+904,Customer_904,62,Male,New York,23358,88,7,14,Laptop,Electronics,2,0
+905,Customer_905,26,Male,Dallas,25698,24,6,10,Laptop,Sports,8,0
+906,Customer_906,22,Female,Houston,64041,83,3,24,Headphones,Fashion,3,0
+907,Customer_907,52,Female,Dallas,144857,27,1,15,Laptop,Electronics,12,0
+908,Customer_908,48,Male,Chicago,32392,53,2,23,Headphones,Sports,18,0
+909,Customer_909,40,Female,Los Angeles,125299,12,7,4,Watch,Fashion,16,1
+910,Customer_910,19,Female,Dallas,87766,1,6,25,Headphones,Sports,3,0
+911,Customer_911,39,Female,Los Angeles,43929,21,9,20,Shoes,Electronics,1,0
+912,Customer_912,63,Female,Houston,65939,38,4,15,Laptop,Electronics,5,0
+913,Customer_913,44,Female,Chicago,144997,47,7,4,Laptop,Fashion,18,0
+914,Customer_914,57,Male,Houston,98484,92,3,22,Headphones,Sports,3,0
+915,Customer_915,25,Female,Chicago,146503,10,9,20,Laptop,Fashion,11,0
+916,Customer_916,62,Male,Los Angeles,90204,64,5,26,Watch,Fashion,5,0
+917,Customer_917,22,Male,Dallas,132695,59,6,29,Phone,Sports,9,0
+918,Customer_918,47,Female,Los Angeles,50266,2,1,8,Headphones,Sports,11,0
+919,Customer_919,30,Male,New York,38395,76,7,26,Laptop,Sports,8,0
+920,Customer_920,47,Female,Houston,26078,64,6,28,Headphones,Fashion,9,0
+921,Customer_921,64,Male,New York,61574,95,5,24,Watch,Fashion,2,0
+922,Customer_922,29,Male,Los Angeles,131862,31,4,25,Headphones,Sports,1,0
+923,Customer_923,64,Male,Dallas,74710,22,8,5,Phone,Fashion,1,0
+924,Customer_924,38,Male,Dallas,105824,63,6,10,Shoes,Fashion,15,0
+925,Customer_925,62,Female,Los Angeles,94960,22,6,3,Watch,Fashion,16,1
+926,Customer_926,43,Male,Houston,67111,62,1,17,Laptop,Sports,13,0
+927,Customer_927,31,Female,Dallas,28848,38,1,16,Phone,Electronics,13,0
+928,Customer_928,32,Male,Houston,137509,35,8,29,Shoes,Fashion,13,0
+929,Customer_929,52,Female,Dallas,95504,31,5,24,Watch,Electronics,6,0
+930,Customer_930,42,Male,Dallas,33269,58,1,23,Headphones,Sports,2,0
+931,Customer_931,37,Female,New York,42553,47,5,26,Watch,Sports,6,0
+932,Customer_932,21,Male,New York,127205,59,2,18,Headphones,Fashion,17,0
+933,Customer_933,32,Female,Dallas,25368,14,7,12,Laptop,Sports,19,0
+934,Customer_934,36,Female,Dallas,73822,35,1,3,Shoes,Fashion,4,0
+935,Customer_935,34,Male,Houston,95426,32,8,24,Laptop,Fashion,7,0
+936,Customer_936,49,Male,Chicago,133002,50,1,3,Headphones,Sports,4,0
+937,Customer_937,32,Female,Dallas,129708,70,5,16,Headphones,Electronics,15,0
+938,Customer_938,33,Male,Dallas,67101,68,8,27,Shoes,Sports,16,0
+939,Customer_939,25,Male,Los Angeles,82653,4,2,3,Laptop,Sports,15,1
+940,Customer_940,62,Female,Dallas,65226,31,9,7,Headphones,Sports,2,0
+941,Customer_941,56,Female,Dallas,72999,71,8,12,Shoes,Fashion,10,0
+942,Customer_942,55,Female,New York,139932,57,3,10,Laptop,Sports,18,0
+943,Customer_943,56,Male,Los Angeles,117137,69,5,29,Phone,Fashion,2,0
+944,Customer_944,47,Female,Houston,57034,45,7,5,Shoes,Sports,6,0
+945,Customer_945,49,Female,Chicago,144855,4,7,6,Phone,Fashion,10,0
+946,Customer_946,49,Male,Chicago,39601,15,8,26,Shoes,Electronics,9,0
+947,Customer_947,20,Female,Houston,136452,74,4,6,Headphones,Fashion,10,0
+948,Customer_948,21,Female,Chicago,23722,43,1,4,Shoes,Electronics,17,0
+949,Customer_949,23,Male,Los Angeles,53576,83,5,22,Laptop,Electronics,3,0
+950,Customer_950,28,Female,New York,60469,65,4,22,Phone,Electronics,13,0
+951,Customer_951,29,Male,Dallas,47386,3,9,28,Laptop,Fashion,14,0
+952,Customer_952,58,Female,New York,134912,18,1,27,Watch,Fashion,9,0
+953,Customer_953,64,Female,Houston,21814,74,3,29,Watch,Sports,5,0
+954,Customer_954,51,Male,Dallas,133710,87,9,28,Phone,Sports,13,0
+955,Customer_955,47,Female,New York,109335,25,9,14,Laptop,Electronics,9,0
+956,Customer_956,51,Male,Houston,119352,78,3,20,Shoes,Electronics,10,0
+957,Customer_957,39,Female,Los Angeles,95874,75,5,21,Shoes,Fashion,13,0
+958,Customer_958,59,Female,Houston,47526,81,2,12,Phone,Fashion,18,0
+959,Customer_959,35,Female,New York,124501,75,1,19,Watch,Fashion,3,0
+960,Customer_960,61,Female,Chicago,135700,59,6,25,Shoes,Sports,11,0
+961,Customer_961,19,Female,Los Angeles,45006,48,4,7,Watch,Fashion,15,0
+962,Customer_962,63,Female,Chicago,52766,72,7,15,Shoes,Fashion,8,0
+963,Customer_963,34,Male,Chicago,131483,12,1,29,Phone,Fashion,4,0
+964,Customer_964,33,Male,Houston,80372,8,5,26,Laptop,Sports,4,0
+965,Customer_965,33,Female,Dallas,88379,93,5,23,Shoes,Sports,14,0
+966,Customer_966,54,Male,Los Angeles,135657,71,4,28,Laptop,Sports,3,0
+967,Customer_967,30,Female,Houston,89518,47,4,19,Watch,Electronics,10,0
+968,Customer_968,46,Male,Los Angeles,23092,64,5,27,Watch,Sports,6,0
+969,Customer_969,49,Female,Dallas,24926,36,2,22,Watch,Sports,16,0
+970,Customer_970,36,Male,Houston,59876,54,4,13,Shoes,Electronics,2,0
+971,Customer_971,53,Female,Los Angeles,84140,43,6,29,Shoes,Fashion,15,0
+972,Customer_972,36,Male,Houston,86467,73,7,19,Headphones,Sports,6,0
+973,Customer_973,26,Female,Los Angeles,116837,79,9,20,Phone,Sports,4,0
+974,Customer_974,40,Male,Chicago,23121,82,5,20,Watch,Electronics,11,0
+975,Customer_975,61,Female,Dallas,23748,22,4,29,Headphones,Fashion,2,0
+976,Customer_976,48,Female,New York,116844,42,9,10,Watch,Fashion,7,0
+977,Customer_977,38,Male,Dallas,24675,19,3,25,Phone,Sports,19,0
+978,Customer_978,27,Male,Houston,46206,53,2,27,Phone,Fashion,2,0
+979,Customer_979,49,Male,Dallas,141025,60,8,17,Laptop,Electronics,16,0
+980,Customer_980,48,Female,New York,126511,46,7,21,Phone,Electronics,11,0
+981,Customer_981,21,Female,Chicago,51831,1,7,21,Headphones,Fashion,7,0
+982,Customer_982,28,Male,New York,132025,50,1,1,Phone,Fashion,1,0
+983,Customer_983,24,Female,Los Angeles,122958,92,5,10,Watch,Sports,2,0
+984,Customer_984,36,Female,New York,115849,24,4,12,Watch,Sports,11,0
+985,Customer_985,20,Female,Houston,129863,50,3,12,Shoes,Fashion,10,0
+986,Customer_986,33,Male,Los Angeles,104762,54,2,17,Headphones,Sports,2,0
+987,Customer_987,45,Female,Los Angeles,68443,54,4,6,Watch,Fashion,10,0
+988,Customer_988,30,Male,Houston,28635,42,8,1,Shoes,Electronics,9,0
+989,Customer_989,33,Male,Dallas,78741,42,5,22,Shoes,Electronics,13,0
+990,Customer_990,60,Female,Houston,60469,57,4,18,Laptop,Fashion,9,0
+991,Customer_991,29,Female,Dallas,114543,34,9,2,Laptop,Sports,8,0
+992,Customer_992,49,Male,Chicago,76392,76,9,10,Watch,Electronics,2,0
+993,Customer_993,19,Male,New York,42191,20,7,28,Headphones,Fashion,1,0
+994,Customer_994,44,Female,New York,132050,36,8,22,Phone,Fashion,2,0
+995,Customer_995,32,Female,New York,46270,57,2,29,Shoes,Sports,12,0
+996,Customer_996,56,Female,Houston,47236,28,4,29,Laptop,Electronics,10,0
+997,Customer_997,41,Male,Houston,39053,78,5,18,Headphones,Sports,14,0
+998,Customer_998,23,Male,Houston,41153,58,6,24,Shoes,Electronics,4,0
+999,Customer_999,33,Female,Houston,144588,36,6,14,Phone,Fashion,4,0
+1000,Customer_1000,53,Female,New York,73687,89,1,13,Headphones,Fashion,18,0
